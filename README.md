@@ -32,7 +32,7 @@ A visual color editor for [SimpleX Chat](https://simplex.chat) themes. Pick a co
 
 Best used on a desktop browser.
 
-Use the [live version](https://adv3n10.github.io/simplex-theme-creator/), or download this repo and open `index.html` in any browser. It is a single file with no build step and no server needed (fonts load from Google Fonts when online).
+Use the [live version](https://adv3n10.github.io/simplex-theme-creator/), or download this repo and open `index.html` in any browser. It is a single file with no build step, no server and no outside requests, so it also works offline.
 
 1. Choose a base (Dark, Light, SimpleX or Black), start from a preset, or generate a palette from one color.
 2. Change colors with the picker, the opacity slider or the hex field.
