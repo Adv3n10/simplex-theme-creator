@@ -6,6 +6,19 @@ A visual color editor for [SimpleX Chat](https://simplex.chat) themes. Pick a co
 
 > **Unofficial.** This is a community tool and is not affiliated with or endorsed by SimpleX.
 
+## Use it
+
+Best used on a desktop browser.
+
+Use the [live version](https://adv3n10.github.io/simplex-theme-creator/), or download this repo and open `index.html` in any browser. It is a single file with no build step, no server and no outside requests, so it also works offline.
+
+1. Choose a base (Dark, Light, SimpleX or Black), start from a preset, or generate a palette from one color.
+2. Change colors with the picker, the opacity slider or the hex field.
+3. Name your theme in the top bar, then click **Download** to save the `.theme` file. You can also click **Copy text** and save it yourself.
+4. In SimpleX Chat, open Settings → Appearance → Customize theme → Import theme.
+
+To edit an existing theme, drop the file onto the import box, or paste its contents and click **Load into editor**.
+
 ## Features
 
 - A color picker, opacity slider and `#AARRGGBB` hex field for every themeable color, plus wallpaper background, the app's built-in wallpaper patterns (cats, flowers, hearts, kids, school, travel), tint and scale
@@ -27,19 +40,6 @@ A visual color editor for [SimpleX Chat](https://simplex.chat) themes. Pick a co
 - Import an existing theme by dropping the file, choosing it, or pasting its contents. Colors the file leaves out fall back on the app's defaults for its base, as in the app
 - Light, dark or system appearance for the editor itself
 - Keyboard shortcuts: `Ctrl+Z` undo, `Ctrl+Shift+Z` redo, `Ctrl+S` download
-
-## Use it
-
-Best used on a desktop browser.
-
-Use the [live version](https://adv3n10.github.io/simplex-theme-creator/), or download this repo and open `index.html` in any browser. It is a single file with no build step, no server and no outside requests, so it also works offline.
-
-1. Choose a base (Dark, Light, SimpleX or Black), start from a preset, or generate a palette from one color.
-2. Change colors with the picker, the opacity slider or the hex field.
-3. Name your theme in the top bar, then click **Download** to save the `.theme` file. You can also click **Copy text** and save it yourself.
-4. In SimpleX Chat, open Settings → Appearance → Customize theme → Import theme.
-
-To edit an existing theme, drop the file onto the import box, or paste its contents and click **Load into editor**.
 
 ## Notes
 
